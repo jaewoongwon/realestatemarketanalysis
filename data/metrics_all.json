@@ -1,0 +1,477 @@
+{
+  "강남구": {
+    "25Q1": {
+      "raw": 1768,
+      "net": 1640,
+      "ppa_med": 3035.1,
+      "med_eok": 24.7,
+      "over25_pct": 47.7
+    },
+    "26Q1": {
+      "raw": 558,
+      "net": 529,
+      "ppa_med": 3117.4,
+      "med_eok": 23.0,
+      "over25_pct": 43.2
+    },
+    "vol_chg": -68.4,
+    "vol_chg_net": -67.7,
+    "price_chg": 2.7
+  },
+  "강동구": {
+    "25Q1": {
+      "raw": 1287,
+      "net": 1158,
+      "ppa_med": 1576.8,
+      "med_eok": 12.3,
+      "over25_pct": 0.2
+    },
+    "26Q1": {
+      "raw": 818,
+      "net": 788,
+      "ppa_med": 1680.7,
+      "med_eok": 12.3,
+      "over25_pct": 0.2
+    },
+    "vol_chg": -36.4,
+    "vol_chg_net": -32.0,
+    "price_chg": 6.6
+  },
+  "강북구": {
+    "25Q1": {
+      "raw": 254,
+      "net": 239,
+      "ppa_med": 872.2,
+      "med_eok": 6.5,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 427,
+      "net": 422,
+      "ppa_med": 920.8,
+      "med_eok": 7.1,
+      "over25_pct": 0.0
+    },
+    "vol_chg": 68.1,
+    "vol_chg_net": 76.6,
+    "price_chg": 5.6
+  },
+  "강서구": {
+    "25Q1": {
+      "raw": 901,
+      "net": 836,
+      "ppa_med": 1202.0,
+      "med_eok": 7.7,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 1147,
+      "net": 1116,
+      "ppa_med": 1270.9,
+      "med_eok": 8.9,
+      "over25_pct": 0.0
+    },
+    "vol_chg": 27.3,
+    "vol_chg_net": 33.5,
+    "price_chg": 5.7
+  },
+  "관악구": {
+    "25Q1": {
+      "raw": 497,
+      "net": 466,
+      "ppa_med": 1071.1,
+      "med_eok": 7.8,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 646,
+      "net": 625,
+      "ppa_med": 1114.2,
+      "med_eok": 8.9,
+      "over25_pct": 0.0
+    },
+    "vol_chg": 30.0,
+    "vol_chg_net": 34.1,
+    "price_chg": 4.0
+  },
+  "광진구": {
+    "25Q1": {
+      "raw": 520,
+      "net": 491,
+      "ppa_med": 1739.4,
+      "med_eok": 13.4,
+      "over25_pct": 4.2
+    },
+    "26Q1": {
+      "raw": 213,
+      "net": 203,
+      "ppa_med": 1926.1,
+      "med_eok": 13.7,
+      "over25_pct": 5.6
+    },
+    "vol_chg": -59.0,
+    "vol_chg_net": -58.7,
+    "price_chg": 10.7
+  },
+  "구로구": {
+    "25Q1": {
+      "raw": 723,
+      "net": 679,
+      "ppa_med": 930.0,
+      "med_eok": 6.5,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 1055,
+      "net": 1041,
+      "ppa_med": 978.0,
+      "med_eok": 7.0,
+      "over25_pct": 0.0
+    },
+    "vol_chg": 45.9,
+    "vol_chg_net": 53.3,
+    "price_chg": 5.2
+  },
+  "금천구": {
+    "25Q1": {
+      "raw": 201,
+      "net": 184,
+      "ppa_med": 793.4,
+      "med_eok": 5.8,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 342,
+      "net": 330,
+      "ppa_med": 848.6,
+      "med_eok": 6.0,
+      "over25_pct": 0.0
+    },
+    "vol_chg": 70.1,
+    "vol_chg_net": 79.3,
+    "price_chg": 7.0
+  },
+  "노원구": {
+    "25Q1": {
+      "raw": 1193,
+      "net": 1111,
+      "ppa_med": 961.2,
+      "med_eok": 5.6,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 2121,
+      "net": 2070,
+      "ppa_med": 1023.9,
+      "med_eok": 6.0,
+      "over25_pct": 0.0
+    },
+    "vol_chg": 77.8,
+    "vol_chg_net": 86.3,
+    "price_chg": 6.5
+  },
+  "도봉구": {
+    "25Q1": {
+      "raw": 378,
+      "net": 355,
+      "ppa_med": 746.7,
+      "med_eok": 5.0,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 626,
+      "net": 609,
+      "ppa_med": 824.2,
+      "med_eok": 5.5,
+      "over25_pct": 0.0
+    },
+    "vol_chg": 65.6,
+    "vol_chg_net": 71.5,
+    "price_chg": 10.4
+  },
+  "동대문구": {
+    "25Q1": {
+      "raw": 856,
+      "net": 773,
+      "ppa_med": 1166.9,
+      "med_eok": 8.3,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 781,
+      "net": 758,
+      "ppa_med": 1243.9,
+      "med_eok": 9.4,
+      "over25_pct": 0.0
+    },
+    "vol_chg": -8.8,
+    "vol_chg_net": -1.9,
+    "price_chg": 6.6
+  },
+  "동작구": {
+    "25Q1": {
+      "raw": 1053,
+      "net": 973,
+      "ppa_med": 1609.1,
+      "med_eok": 12.2,
+      "over25_pct": 0.9
+    },
+    "26Q1": {
+      "raw": 578,
+      "net": 562,
+      "ppa_med": 1742.9,
+      "med_eok": 14.1,
+      "over25_pct": 0.9
+    },
+    "vol_chg": -45.1,
+    "vol_chg_net": -42.2,
+    "price_chg": 8.3
+  },
+  "마포구": {
+    "25Q1": {
+      "raw": 1122,
+      "net": 1053,
+      "ppa_med": 1905.7,
+      "med_eok": 14.1,
+      "over25_pct": 1.0
+    },
+    "26Q1": {
+      "raw": 481,
+      "net": 457,
+      "ppa_med": 1644.3,
+      "med_eok": 13.3,
+      "over25_pct": 3.5
+    },
+    "vol_chg": -57.1,
+    "vol_chg_net": -56.6,
+    "price_chg": -13.7
+  },
+  "서대문구": {
+    "25Q1": {
+      "raw": 677,
+      "net": 604,
+      "ppa_med": 1350.7,
+      "med_eok": 9.7,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 737,
+      "net": 712,
+      "ppa_med": 1268.0,
+      "med_eok": 9.7,
+      "over25_pct": 0.0
+    },
+    "vol_chg": 8.9,
+    "vol_chg_net": 17.9,
+    "price_chg": -6.1
+  },
+  "서초구": {
+    "25Q1": {
+      "raw": 1448,
+      "net": 1393,
+      "ppa_med": 2925.4,
+      "med_eok": 26.6,
+      "over25_pct": 53.9
+    },
+    "26Q1": {
+      "raw": 448,
+      "net": 427,
+      "ppa_med": 2261.0,
+      "med_eok": 20.6,
+      "over25_pct": 37.1
+    },
+    "vol_chg": -69.1,
+    "vol_chg_net": -69.3,
+    "price_chg": -22.7
+  },
+  "성동구": {
+    "25Q1": {
+      "raw": 1261,
+      "net": 1128,
+      "ppa_med": 1919.5,
+      "med_eok": 14.0,
+      "over25_pct": 3.3
+    },
+    "26Q1": {
+      "raw": 369,
+      "net": 352,
+      "ppa_med": 2168.8,
+      "med_eok": 16.5,
+      "over25_pct": 5.7
+    },
+    "vol_chg": -70.7,
+    "vol_chg_net": -68.8,
+    "price_chg": 13.0
+  },
+  "성북구": {
+    "25Q1": {
+      "raw": 909,
+      "net": 821,
+      "ppa_med": 1106.8,
+      "med_eok": 8.0,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 1128,
+      "net": 1102,
+      "ppa_med": 1140.2,
+      "med_eok": 9.0,
+      "over25_pct": 0.0
+    },
+    "vol_chg": 24.1,
+    "vol_chg_net": 34.2,
+    "price_chg": 3.0
+  },
+  "송파구": {
+    "25Q1": {
+      "raw": 2032,
+      "net": 1937,
+      "ppa_med": 2102.8,
+      "med_eok": 17.8,
+      "over25_pct": 20.9
+    },
+    "26Q1": {
+      "raw": 938,
+      "net": 898,
+      "ppa_med": 2214.1,
+      "med_eok": 16.9,
+      "over25_pct": 25.8
+    },
+    "vol_chg": -53.8,
+    "vol_chg_net": -53.6,
+    "price_chg": 5.3
+  },
+  "양천구": {
+    "25Q1": {
+      "raw": 838,
+      "net": 762,
+      "ppa_med": 1593.3,
+      "med_eok": 12.7,
+      "over25_pct": 5.7
+    },
+    "26Q1": {
+      "raw": 704,
+      "net": 681,
+      "ppa_med": 1313.0,
+      "med_eok": 10.8,
+      "over25_pct": 5.7
+    },
+    "vol_chg": -16.0,
+    "vol_chg_net": -10.6,
+    "price_chg": -17.6
+  },
+  "영등포구": {
+    "25Q1": {
+      "raw": 1117,
+      "net": 1018,
+      "ppa_med": 1479.4,
+      "med_eok": 11.0,
+      "over25_pct": 7.4
+    },
+    "26Q1": {
+      "raw": 862,
+      "net": 838,
+      "ppa_med": 1625.8,
+      "med_eok": 11.5,
+      "over25_pct": 5.7
+    },
+    "vol_chg": -22.8,
+    "vol_chg_net": -17.7,
+    "price_chg": 9.9
+  },
+  "용산구": {
+    "25Q1": {
+      "raw": 540,
+      "net": 490,
+      "ppa_med": 2322.3,
+      "med_eok": 19.0,
+      "over25_pct": 30.9
+    },
+    "26Q1": {
+      "raw": 265,
+      "net": 249,
+      "ppa_med": 2362.1,
+      "med_eok": 20.5,
+      "over25_pct": 35.8
+    },
+    "vol_chg": -50.9,
+    "vol_chg_net": -49.2,
+    "price_chg": 1.7
+  },
+  "은평구": {
+    "25Q1": {
+      "raw": 564,
+      "net": 525,
+      "ppa_med": 1061.6,
+      "med_eok": 7.5,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 937,
+      "net": 908,
+      "ppa_med": 1133.8,
+      "med_eok": 8.4,
+      "over25_pct": 0.0
+    },
+    "vol_chg": 66.1,
+    "vol_chg_net": 73.0,
+    "price_chg": 6.8
+  },
+  "종로구": {
+    "25Q1": {
+      "raw": 175,
+      "net": 158,
+      "ppa_med": 1484.8,
+      "med_eok": 12.6,
+      "over25_pct": 2.9
+    },
+    "26Q1": {
+      "raw": 153,
+      "net": 149,
+      "ppa_med": 1303.3,
+      "med_eok": 10.0,
+      "over25_pct": 5.9
+    },
+    "vol_chg": -12.6,
+    "vol_chg_net": -5.7,
+    "price_chg": -12.2
+  },
+  "중구": {
+    "25Q1": {
+      "raw": 372,
+      "net": 333,
+      "ppa_med": 1539.5,
+      "med_eok": 11.0,
+      "over25_pct": 1.1
+    },
+    "26Q1": {
+      "raw": 247,
+      "net": 235,
+      "ppa_med": 1635.0,
+      "med_eok": 12.0,
+      "over25_pct": 0.0
+    },
+    "vol_chg": -33.6,
+    "vol_chg_net": -29.4,
+    "price_chg": 6.2
+  },
+  "중랑구": {
+    "25Q1": {
+      "raw": 414,
+      "net": 377,
+      "ppa_med": 887.5,
+      "med_eok": 6.2,
+      "over25_pct": 0.0
+    },
+    "26Q1": {
+      "raw": 640,
+      "net": 616,
+      "ppa_med": 930.0,
+      "med_eok": 6.6,
+      "over25_pct": 0.0
+    },
+    "vol_chg": 54.6,
+    "vol_chg_net": 63.4,
+    "price_chg": 4.8
+  }
+}
